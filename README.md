@@ -38,6 +38,11 @@
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
+<hr>
+<p class="text-center">
+  <strong>Certificate &amp; Award:</strong><br><br>
+  <span class="spoiler"><strong>PIXEL FORGE JAM 2026:</strong></span>
+</p>
 <p class="text-center">
   <a href="https://jamcircuit.vercel.app/certificates/cb96d8472efb490a8c7ea2d85d1b0525" target="_blank" rel="noopener noreferrer" title="Verify Certificate (Name: Qag7)">
     <img src="https://img.itch.zone/aW1nLzMzNzUxOTUxLnBuZw==/original/VrVHsq.png" alt="Pixel Forge Mega Jam Certificate - Qag7" width="450" title="Pixel Forge Mega Jam Certificate - Qag7">
