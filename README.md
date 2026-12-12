@@ -1,4 +1,4 @@
-<h1 align='center'> Hi there 👋, I'm Pham Quang Anh 👩‍💻 </h1>
+<h1 align='center'> Hi there , I'm Pham Quang Anh </h1>
 
 <p align='center'>
   I'm in VietNam (Fresher) Software Developer
@@ -11,7 +11,7 @@
 
 <hr>
 
-<h4>🔭  I’m currently working with...</h4>
+<h4>I’m currently working with...</h4>
 
 <p>
   <img src="https://img.shields.io/badge/HTML5%20-%23e34f26.svg?&style=for-the-badge&logo=html5&logoColor=white" />&nbsp;&nbsp;
@@ -23,13 +23,13 @@
 
 <hr>
 
-<h4>🌱  I'm currently learning...</h4>
+<h4>I'm currently learning...</h4>
 <p>
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />&nbsp;&nbsp;&nbsp;&nbsp;
 </p>
 
 <hr>
-<h4>📫 Connect with me:</h4>
+<h4>Connect with me:</h4>
 <p>
   <a href="https://www.facebook.com/profile.php?id=100022384743986" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?&style=for-the-badge&logo=facebook&logoColor=white" />
@@ -38,3 +38,8 @@
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
+<p class="text-center">
+  <a href="https://jamcircuit.vercel.app/certificates/cb96d8472efb490a8c7ea2d85d1b0525" target="_blank" rel="noopener noreferrer" title="Verify Certificate (Name: Qag7)">
+    <img src="https://img.itch.zone/aW1nLzMzNzUxOTUxLnBuZw==/original/VrVHsq.png" alt="Pixel Forge Mega Jam Certificate - Qag7" width="450" title="Pixel Forge Mega Jam Certificate - Qag7">
+  </a></p>
+<figcaption>Enter Submission name Qag7 to see</figcaption>
